@@ -1,0 +1,10 @@
+{
+  "name": "START - Organización personal",
+  "short_name": "START",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f1",
+  "theme_color": "#eef2e9",
+  "description": "Finanzas, recetas, costos, ventas y herramientas de cocina sin conexión.",
+  "icons": []
+}
